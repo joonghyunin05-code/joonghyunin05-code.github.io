@@ -1,0 +1,10 @@
+# Managed by Ansible - dedicated lab
+[mariadb]
+bind-address={{ db_ip }}
+port=3306
+local-infile=0
+ssl-ca=/var/lib/mysql/sungjuk-tls/ca.crt
+ssl-cert=/var/lib/mysql/sungjuk-tls/server.crt
+ssl-key=/var/lib/mysql/sungjuk-tls/server.key
+require-secure-transport=ON
+tls-version=TLSv1.2,TLSv1.3

@@ -1,0 +1,22 @@
+Build environment: Python 3.12.16 / Ansible Core 2.21.7
+Collection installation:
+  ansible.posix 2.2.2 — requires_ansible >=2.16.0 — passed
+  community.mysql 3.16.1 — requires_ansible >=2.9.10 — passed
+Controller configuration: project-only collection search, sys.path scan false,
+  injected facts false, host key checking true — passed
+Extra collection path override rejected — passed
+Inventory graph: www, db01 — passed
+Temporary encrypted Vault read and inventory resolution — passed
+Ansible syntax checks: site.yml, preflight.yml, verify.yml, controller.yml — passed
+Module resolution: firewalld, seboolean, mysql_db, mysql_user, mysql_query — passed
+Offline unittest suite:
+  test_certificates — ok
+  test_controller_guard — ok
+  test_core_and_isolation — ok
+  test_inventory_and_roles — ok
+  test_security_contracts — ok
+  test_yaml — ok
+Ran 6 tests: OK
+Local controller playbook run — blocked: Local RPC server did not start.
+Direct Unix socket bind test — PermissionError [Errno 1] Operation not permitted.
+RHEL remote deployment and PHP/MariaDB runtime — not run.

@@ -1,0 +1,29 @@
+{
+  "project": "sungjuk-ansible v2 Core 2.21",
+  "date": "2026-12-20",
+  "scope": "build_environment",
+  "versions": {
+    "python": "3.12.16",
+    "ansible_core": "2.21.7",
+    "ansible.posix": "2.2.2",
+    "community.mysql": "3.16.1"
+  },
+  "results": [
+    {"test": "install_python_virtual_environment_and_core", "status": "passed"},
+    {"test": "install_two_collections_in_project_path", "status": "passed"},
+    {"test": "check_env_report_positive", "status": "passed"},
+    {"test": "check_env_rejects_extra_collection_path", "status": "passed"},
+    {"test": "inventory_graph_unique_db01_alias", "status": "passed"},
+    {"test": "temporary_encrypted_vault_read_and_inventory_resolution", "status": "passed"},
+    {"test": "site_preflight_verify_controller_syntax_check", "status": "passed"},
+    {"test": "five_collection_modules_ansible_doc_resolution", "status": "passed"},
+    {"test": "offline_unittest_yaml_roles_security_isolation_openssl", "status": "passed", "count": 6},
+    {"test": "controller_playbook_execution", "status": "blocked", "reason": "Core Local RPC server did not start; direct Unix socket bind test returned PermissionError [Errno 1] Operation not permitted in build environment"},
+    {"test": "rhel_remote_deployment_php_mariadb_runtime_e2e_idempotence", "status": "not_run", "reason": "No authorized live RHEL target VMs available"}
+  ],
+  "notes": [
+    "Temporary synthetic Vault and password removed; no actual user secrets used.",
+    "CryptographyDeprecationWarning about DSA from cryptography 51.0.1 appeared during CLI load; syntax checks exited 0.",
+    "This is a build-time report, not a deployment-report.json for the user's lab."
+  ]
+}
